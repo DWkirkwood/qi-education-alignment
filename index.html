@@ -17,6 +17,7 @@
     <li><a href="#recruitment">Recruitment</a></li>
     <li><a href="#curriculum">Curriculum</a></li>
     <li><a href="#supervision">Supervision</a></li>
+    <li><a href="#handover">Handover</a></li>
     <li><a href="#recommendations">Recommendations</a></li>
   </ul>
 </nav>
@@ -196,12 +197,67 @@
   </div>
 </section>
 
-<!-- RECOMMENDATIONS -->
-<section id="recommendations" style="background:var(--bg2)">
+<!-- HANDOVER & ATTRIBUTION -->
+<section id="handover" style="background:var(--bg2)">
   <div class="container">
-    <div class="section-label">19 Recommendations</div>
+    <div class="section-label">The Structural Barrier</div>
+    <h2 class="section-title">Handover, Attribution &amp; the Rotation Problem</h2>
+    <p class="section-desc">QI projects span months or years. Trainees rotate every 4-6 months. Credit goes to whoever presents the final results — not whoever laid the foundations.</p>
+
+    <div class="card-grid" style="margin-bottom:2.5rem">
+      <div class="card"><div class="card-icon icon-red">🔄</div><h3>The Attribution Gap</h3><p>Early-stage work (problem identification, stakeholder engagement, baseline data) is the hardest but least visible. Results get attributed to whoever picks things up at the end, not those with the vision to start in a challenging process.</p></div>
+      <div class="card"><div class="card-icon icon-amber">📡</div><h3>No Feedback Loops</h3><p>Once trainees rotate, they lose all connection to projects they started. No mechanism informs them of progress. The social capital gain is disconnected from the level of effort — breaking the incentive to do foundational work.</p></div>
+      <div class="card"><div class="card-icon icon-purple">⏱️</div><h3>Context-Switching Costs</h3><p>Each handover loses 2-4 weeks of productivity. Better to hand over a completed discrete task than half-finished work riddled with loose ends the next person must untangle.</p></div>
+    </div>
+
+    <!-- Pipeline Diagram -->
+    <div class="card" style="margin-bottom:2rem;font-family:monospace;font-size:.78rem;line-height:1.9;overflow-x:auto;white-space:pre;color:var(--text2)">
+<span style="color:var(--red);font-weight:700">TRAINEE A</span> (Foundation, 4 months)     <span style="color:var(--amber);font-weight:700">TRAINEE B</span> (Core, 6 months)          <span style="color:var(--green);font-weight:700">TRAINEE C</span> (Registrar, 12 months)
+───────────────────────────      ─────────────────────────────     ────────────────────────────
+  Problem identified               Picks up mid-cycle               Presents "results"
+  Stakeholders engaged             Refines data capture             Gets portfolio credit
+  Baseline data started            Runs PDSA cycle 2                ← <span style="color:var(--green);font-weight:700">ATTRIBUTED SUCCESS</span>
+  PDSA cycle 1 begun
+  ↑ <span style="color:var(--red)">INVISIBLE EFFORT</span>               ↑ <span style="color:var(--amber)">INVISIBLE EFFORT</span>
+    </div>
+
+    <!-- Task Duration Guide -->
+    <h3 style="margin:2rem 0 1rem;font-size:1.2rem">QI Task Duration Guide — Match Tasks to Rotation Length</h3>
+    <p style="color:var(--text2);margin-bottom:1.5rem;font-size:.9rem">Supervisors should allocate discrete, completable tasks based on the trainee's actual time in the team. This reduces half-finished handovers and context-switching.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>QI Task</th><th>Duration</th><th>Min Rotation</th><th>Handover Risk</th><th>Deliverable</th></tr></thead>
+        <tbody>
+          <tr><td>Data capture tool design</td><td>2-4 weeks</td><td>Any</td><td style="color:var(--green)">✓ Low</td><td>Finished tool</td></tr>
+          <tr><td>Data collection period</td><td>2-8 weeks</td><td>Any</td><td style="color:var(--green)">✓ Low</td><td>Complete dataset</td></tr>
+          <tr><td>Data cleaning &amp; analysis</td><td>1-3 weeks</td><td>Any</td><td style="color:var(--green)">✓ Low</td><td>Analysis report</td></tr>
+          <tr><td>Literature / evidence review</td><td>2-4 weeks</td><td>Any</td><td style="color:var(--green)">✓ Low</td><td>Written review</td></tr>
+          <tr><td>Process mapping</td><td>1-2 weeks</td><td>Any</td><td style="color:var(--green)">✓ Low</td><td>Process diagram</td></tr>
+          <tr><td>Survey design &amp; distribution</td><td>2-4 weeks</td><td>Any</td><td style="color:var(--green)">✓ Low</td><td>Survey + responses</td></tr>
+          <tr><td>Focus group (prep + run + report)</td><td>3-6 weeks</td><td>4+ months</td><td style="color:var(--green)">✓ Low</td><td>Focus group report</td></tr>
+          <tr><td>Single PDSA cycle</td><td>4-8 weeks</td><td>4+ months</td><td style="color:var(--amber)">⚠ Medium</td><td>Complete cycle with evaluation</td></tr>
+          <tr><td>Stakeholder engagement</td><td>4-12+ weeks</td><td>6+ months</td><td style="color:var(--amber)">⚠ Medium</td><td>Stakeholder map + relationships</td></tr>
+          <tr><td>Guideline development</td><td>8-16 weeks</td><td>6+ months</td><td style="color:var(--amber)">⚠ Medium</td><td>Draft guideline</td></tr>
+          <tr><td>Full QI project (problem → change)</td><td>6-18 months</td><td>12+ months</td><td style="color:var(--red)">❌ High</td><td>Requires continuity</td></tr>
+          <tr><td>Culture change intervention</td><td>12-36 months</td><td>Consultant-led</td><td style="color:var(--red)">❌ Very High</td><td>Embedded leadership needed</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:2rem;border-left:3px solid var(--teal)">
+      <h3 style="margin-bottom:.5rem">The Gantt Principle</h3>
+      <p style="color:var(--text2);font-size:.9rem"><strong>Foundation trainees (4 months)</strong> should be allocated discrete data/review tasks they can complete and hand over as finished products. <strong>Core trainees (6 months)</strong> can own a full PDSA cycle or stakeholder engagement piece. <strong>Registrars (12+ months)</strong> can own multi-cycle projects with sustainability planning. Each person hands over <em>completed work</em> the next person can build upon — not loose ends that need tidying.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RECOMMENDATIONS -->
+<section id="recommendations">
+  <div class="container">
+    <div class="section-label">26 Recommendations</div>
     <h2 class="section-title">What Needs to Change</h2>
-    <p class="section-desc">Recommendations across three pillars: Recruitment, Curriculum, and Supervision.</p>
+    <p class="section-desc">Recommendations across four pillars: Recruitment, Curriculum, Supervision, and Handover.</p>
 
     <div class="rec-grid">
       <div class="rec-card pillar-r"><div class="rec-id" style="color:var(--teal)">Recruitment R1</div><h4>Establish minimum QI weighting across all specialties</h4><p>Prevents GP Paradox-type misalignment where 40% of trainees have zero incentive.</p></div>
@@ -214,6 +270,11 @@
       <div class="rec-card pillar-s"><div class="rec-id" style="color:var(--accent2)">Supervision S1</div><h4>Develop national QI assessor training standard</h4><p>No College currently requires QI-specific assessor training.</p></div>
       <div class="rec-card pillar-s"><div class="rec-id" style="color:var(--accent2)">Supervision S2</div><h4>Pilot QI assessor calibration programme</h4><p>Assessors should demonstrate QI competence and inter-rater agreement.</p></div>
       <div class="rec-card pillar-s"><div class="rec-id" style="color:var(--accent2)">Supervision S3</div><h4>Mandate separate QI discussion in ES reports</h4><p>QI competence should not be invisible within global judgements.</p></div>
+      <div class="rec-card" style="border-left:3px solid var(--green)"><div class="rec-id" style="color:var(--green)">Handover H1</div><h4>Develop QI Task Duration Guide for supervisors</h4><p>Match task allocation to available rotation time — no more half-finished PDSA cycles.</p></div>
+      <div class="rec-card" style="border-left:3px solid var(--green)"><div class="rec-id" style="color:var(--green)">Handover H2</div><h4>Mandate structured QI handover documents</h4><p>Standardise what's handed over between rotations. Reduce context-switching costs.</p></div>
+      <div class="rec-card" style="border-left:3px solid var(--green)"><div class="rec-id" style="color:var(--green)">Handover H3</div><h4>Implement contributor attribution in QI registry</h4><p>All contributors credited proportionally — not just the final presenter.</p></div>
+      <div class="rec-card" style="border-left:3px solid var(--green)"><div class="rec-id" style="color:var(--green)">Handover H4</div><h4>Create sustained impact feedback loops</h4><p>Previous contributors notified when the project they helped build reaches milestones.</p></div>
+      <div class="rec-card" style="border-left:3px solid var(--green)"><div class="rec-id" style="color:var(--green)">Handover H5</div><h4>Credit foundational work explicitly in WBAs</h4><p>"Problem identification" and "stakeholder engagement" should be assessable milestones, not invisible prerequisites.</p></div>
     </div>
   </div>
 </section>
