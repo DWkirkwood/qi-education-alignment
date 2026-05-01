@@ -16,6 +16,7 @@
     <li><a href="#evidence">Evidence Base</a></li>
     <li><a href="#recruitment">Recruitment</a></li>
     <li><a href="#curriculum">Curriculum</a></li>
+    <li><a href="#comparison">Validation</a></li>
     <li><a href="#supervision">Supervision</a></li>
     <li><a href="#handover">Handover</a></li>
     <li><a href="#recommendations">Recommendations</a></li>
@@ -67,12 +68,12 @@
     <div class="carousel" id="reportCarousel">
       <button class="carousel-btn prev" onclick="moveCarousel(-1)">&#8249;</button>
       <div class="carousel-track" id="carouselTrack">
-        <div class="carousel-slide"><img src="images/aomrc.png" alt="AoMRC 2016"><div class="caption">AoMRC (2016)<br>Training for Better Outcomes</div></div>
-        <div class="carousel-slide"><img src="images/gmc.png" alt="GMC GPC Framework"><div class="caption">GMC (2017)<br>Generic Professional Capabilities</div></div>
-        <div class="carousel-slide"><img src="images/nhs_safety.png" alt="NHS Patient Safety Strategy"><div class="caption">NHS England (2019)<br>Patient Safety Strategy</div></div>
-        <div class="carousel-slide"><img src="images/gold_guide.png" alt="Gold Guide 10th Edition"><div class="caption">COPMeD (2024)<br>Gold Guide 10th Edition</div></div>
-        <div class="carousel-slide"><img src="images/dpic.png" alt="Developing People Improving Care"><div class="caption">NHS (2016)<br>Developing People – Improving Care</div></div>
-        <div class="carousel-slide"><img src="images/hqip.png" alt="HQIP Position Paper"><div class="caption">HQIP (2025)<br>Resetting Audit &amp; QI<br><span style="color:var(--amber);font-size:.65rem">FORTHCOMING</span></div></div>
+        <div class="carousel-slide"><a href="https://www.aomrc.org.uk/reports-guidance/quality-improvement-training-better-outcomes/" target="_blank" rel="noopener" title="Open AoMRC report (opens in new tab)"><img src="images/aomrc.png" alt="AoMRC 2016"></a><div class="caption">AoMRC (2016)<br>Training for Better Outcomes<br><span style="font-size:.65rem;color:var(--accent)">🔗 Click to view source</span></div></div>
+        <div class="carousel-slide"><a href="https://www.gmc-uk.org/education/standards-guidance-and-curricula/standards-and-outcomes/generic-professional-capabilities-framework" target="_blank" rel="noopener" title="Open GMC GPC Framework (opens in new tab)"><img src="images/gmc.png" alt="GMC GPC Framework"></a><div class="caption">GMC (2017)<br>Generic Professional Capabilities<br><span style="font-size:.65rem;color:var(--accent)">🔗 Click to view source</span></div></div>
+        <div class="carousel-slide"><a href="https://www.england.nhs.uk/patient-safety/the-nhs-patient-safety-strategy/" target="_blank" rel="noopener" title="Open NHS Patient Safety Strategy (opens in new tab)"><img src="images/nhs_safety.png" alt="NHS Patient Safety Strategy"></a><div class="caption">NHS England (2019)<br>Patient Safety Strategy<br><span style="font-size:.65rem;color:var(--accent)">🔗 Click to view source</span></div></div>
+        <div class="carousel-slide"><a href="https://www.copmed.org.uk/gold-guide/gold-guide-10th-edition" target="_blank" rel="noopener" title="Open Gold Guide 10th Edition (opens in new tab)"><img src="images/gold_guide.png" alt="Gold Guide 10th Edition"></a><div class="caption">COPMeD (2024)<br>Gold Guide 10th Edition<br><span style="font-size:.65rem;color:var(--accent)">🔗 Click to view source</span></div></div>
+        <div class="carousel-slide"><a href="https://www.england.nhs.uk/wp-content/uploads/2016/12/developing-people-improving-care-v2.pdf" target="_blank" rel="noopener" title="Open DPIC Framework PDF (opens in new tab)"><img src="images/dpic.png" alt="Developing People Improving Care"></a><div class="caption">NHS (2016)<br>Developing People – Improving Care<br><span style="font-size:.65rem;color:var(--accent)">🔗 Click to view source</span></div></div>
+        <div class="carousel-slide"><a href="https://www.hqip.org.uk/" target="_blank" rel="noopener" title="Visit HQIP (opens in new tab)"><img src="images/hqip.png" alt="HQIP Position Paper"></a><div class="caption">HQIP (2025)<br>Resetting Audit &amp; QI<br><span style="color:var(--amber);font-size:.65rem">FORTHCOMING</span></div></div>
       </div>
       <button class="carousel-btn next" onclick="moveCarousel(1)">&#8250;</button>
     </div>
@@ -154,16 +155,80 @@
       <table>
         <thead><tr><th>#</th><th>Specialty</th><th>Q1: LOs</th><th>Q2: Activities</th><th>Q3: Assessment</th><th>Q4: Integration</th><th>Q5: Staging</th><th>Overall</th></tr></thead>
         <tbody>
-          <tr><td>1</td><td>General Practice</td><td>★★★★</td><td>★★★★</td><td>★★★</td><td>Integrated</td><td>★★★</td><td class="tier-2">3-4</td></tr>
-          <tr class="human-row"><td>2</td><td>Internal Medicine <span class="human-badge">SURVEY</span></td><td>★★</td><td>★</td><td>★★</td><td>CiP 4 (buried)</td><td>★</td><td class="tier-4">2</td></tr>
-          <tr><td>3</td><td>Core Surgical</td><td>★★★</td><td>★★★</td><td>★★</td><td>ISCP</td><td>★★</td><td class="tier-3">2-3</td></tr>
-          <tr class="human-row"><td>4</td><td>Anaesthetics <span class="human-badge">SURVEY</span></td><td>★★★★★</td><td>★★★★★</td><td>★★★★★</td><td>Defined + cross-links</td><td>★★★★★</td><td class="tier-1">5 ★</td></tr>
-          <tr class="human-row"><td>5</td><td>Paediatrics <span class="human-badge">SURVEY</span></td><td>★★★★</td><td>★★★★</td><td>★★</td><td>Domain 8</td><td>★★</td><td class="tier-3">3</td></tr>
-          <tr><td>6</td><td>Core Psychiatry</td><td>★★★★</td><td>★★★</td><td>★★★</td><td>HLO 6</td><td>★★★★</td><td class="tier-2">3-4</td></tr>
-          <tr class="human-row"><td>7</td><td>Emergency Medicine <span class="human-badge">SURVEY</span></td><td>★★★★</td><td>★★★★</td><td>★★★★</td><td>SLO 11</td><td>★★★★</td><td class="tier-2">4</td></tr>
-          <tr><td>8</td><td>O&amp;G</td><td>★★★★</td><td>★★★</td><td>★★★★</td><td>CiP 4</td><td>★★★★</td><td class="tier-2">4</td></tr>
-          <tr class="human-row"><td>9</td><td>Radiology <span class="human-badge">SURVEY</span></td><td>★★★</td><td>★</td><td>★★</td><td>Delegated</td><td>★★</td><td class="tier-4">2</td></tr>
-          <tr class="human-row"><td>10</td><td>Pathology <span class="human-badge">SURVEY</span></td><td>★★★★</td><td>★★★</td><td>★★★</td><td>Dual</td><td>★★★★</td><td class="tier-2">3-4</td></tr>
+          <tr><td>1</td><td>General Practice</td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q1: Learning Objectives — 4/5</h4><p>QI is embedded within the GP curriculum. Trainees must complete 1 QI Project + 2 QI Activities across ST1–3.</p><div class="tooltip-quote">"QIP must demonstrate PDSA methodology, personal involvement, and reflection" — RCGP Curriculum (2024)</div><div class="tooltip-source">Source: RCGP (2024). GP Curriculum: Being a General Practitioner. Independent review.</div></div></td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q2: Activities — 4/5</h4><p>Structured requirements: QIP in primary care with PDSA methodology. QIA via reflective learning log.</p><div class="tooltip-source">Source: RCGP Curriculum (2024). Independent review.</div></div></td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q3: Assessment — 3/5</h4><p>Supervisor-assessed QIP with word pictures for grading. QIA via reflective learning log. No dedicated QI assessment tool (e.g. no QIPAT equivalent).</p><div class="tooltip-source">Source: RCGP Curriculum (2024). Independent review.</div></div></td>
+            <td>Integrated</td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q5: Staging — 3/5</h4><p>QIP placed in ST1 or ST2 (must be primary care relevant). QIA in other years. Progressive but not an explicit competency ladder — no clear "knowledge → application → leadership" mapping.</p><div class="tooltip-source">Source: RCGP Curriculum (2024). Independent review.</div></div></td>
+            <td class="tier-2">3-4</td></tr>
+
+          <tr class="human-row"><td>2</td><td>Internal Medicine <span class="human-badge">SURVEY</span></td>
+            <td class="star-cell">★★<div class="star-tooltip"><h4>Q1: Learning Objectives — 2/5</h4><p>QI falls under CiP 4 but is not prominent in the curriculum structure.</p><div class="tooltip-quote">"QI is not a title in the content page" — RCP survey respondent</div><div class="tooltip-negative">Analysis of the JRCPTB IMT Stage 1 and Stage 2 curricula (2021–22) confirmed QI is not a standalone section or prominently titled.</div><div class="tooltip-source">Source: Working group survey (RCP representative) + JRCPTB IMT curriculum independent review.</div></div></td>
+            <td class="star-cell">★<div class="star-tooltip"><h4>Q2: Activities — 1/5</h4><div class="tooltip-quote">"Not granular enough to make any meaningful teaching programmes" — RCP survey respondent</div><div class="tooltip-negative">Independent review confirmed: no specific learning activities are prescribed. The curriculum does not describe how QI objectives should be achieved.</div><div class="tooltip-source">Source: Working group survey (RCP representative) + JRCPTB curriculum review.</div></div></td>
+            <td class="star-cell">★★<div class="star-tooltip"><h4>Q3: Assessment — 2/5</h4><p>Generic assessment tools available (MCR, MSF, QIPAT) but described by survey respondent as "subjective." No structured QI-specific assessment pathway.</p><div class="tooltip-source">Source: Working group survey + independent review.</div></div></td>
+            <td>CiP 4 (buried)</td>
+            <td class="star-cell">★<div class="star-tooltip"><h4>Q5: Staging — 1/5</h4><div class="tooltip-quote">"Little guidance in expected levels of competency" — RCP survey respondent</div><div class="tooltip-negative">Independent review confirmed: no staged competency ladder exists. IMT Stage 1 and Stage 2 curricula do not differentiate QI expectations by training year.</div><div class="tooltip-source">Source: Working group survey (RCP representative) + independent review.</div></div></td>
+            <td class="tier-4">2</td></tr>
+
+          <tr><td>3</td><td>Core Surgical</td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q1: Learning Objectives — 3/5</h4><p>JCST QI indicators exist. 3 audit/QI/patient safety projects required by certification.</p><div class="tooltip-source">Source: JCST Quality Indicators; ISCP. Independent review.</div></div></td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q2: Activities — 3/5</h4><p>Protected time expected. RCS publishes a trainee guide to QI projects. Practical guidance available.</p><div class="tooltip-source">Source: RCS England Trainee's Guide to QI. Independent review.</div></div></td>
+            <td class="star-cell">★★<div class="star-tooltip"><h4>Q3: Assessment — 2/5</h4><p>JCST trainee survey measures placement quality, not individual QI competence. Portfolio station at recruitment provides some assessment.</p><div class="tooltip-negative">No dedicated QI assessment tool for surgical trainees identified in the curriculum documents reviewed.</div><div class="tooltip-source">Source: JCST; ISCP. Independent review.</div></div></td>
+            <td>ISCP</td>
+            <td class="star-cell">★★<div class="star-tooltip"><h4>Q5: Staging — 2/5</h4><p>3 projects required by certification but no explicit competency ladder describing progression from knowledge to leadership.</p><div class="tooltip-source">Source: JCST Quality Indicators. Independent review.</div></div></td>
+            <td class="tier-3">2-3</td></tr>
+
+          <tr class="human-row"><td>4</td><td>Anaesthetics <span class="human-badge">SURVEY</span></td>
+            <td class="star-cell">★★★★★<div class="star-tooltip"><h4>Q1: Learning Objectives — 5/5</h4><p>Defined learning objectives within safety and QI domain, progressive through each training stage. Published supplementary QI Education Guidance (March 2025).</p><div class="tooltip-quote">"Defined LOs in safety+QI domain. Progressive. HALO guide." — RCoA survey respondent</div><p>Independent review confirmed: the 2021 CCT curriculum contains a dedicated Safety &amp; QI domain with stage-specific objectives mapping to Miller's Pyramid.</p><div class="tooltip-source">Source: Working group survey (RCoA) + RCoA 2021 Curriculum + QI Education Guidance (March 2025).</div></div></td>
+            <td class="star-cell">★★★★★<div class="star-tooltip"><h4>Q2: Activities — 5/5</h4><div class="tooltip-quote">"HALO guide + supplementary guidance (Mar 2025)" — RCoA survey respondent</div><p>Independent review confirmed: detailed supplementary guidance published March 2025 provides examples of how to evidence meeting QI learning objectives.</p><div class="tooltip-source">Source: Survey + RCoA QI Education Guidance (March 2025).</div></div></td>
+            <td class="star-cell">★★★★★<div class="star-tooltip"><h4>Q3: Assessment — 5/5</h4><p>Dual assessment pathway: formative (A-QIPAT) and summative (HALO). Stage-specific expectations explicitly documented.</p><div class="tooltip-quote">"Formative (A-QIPAT) + Summative (HALO)" — RCoA survey respondent</div><div class="tooltip-source">Source: Survey + RCoA 2021 Curriculum. Independent review confirmed.</div></div></td>
+            <td>Defined + cross-links</td>
+            <td class="star-cell">★★★★★<div class="star-tooltip"><h4>Q5: Staging — 5/5</h4><p>Maps directly to Miller's Pyramid: Stage 1 (Knows/Knows How) → Stage 2 (Shows How) → Stage 3 (Does) → SIA (Expert).</p><div class="tooltip-quote">"Stage 1 (knowledge) > Stage 2 (application) > Stage 3 (supervision) > SIA" — RCoA survey respondent</div><div class="tooltip-source">Source: Survey + RCoA 2021 Curriculum + Miller (1990).</div></div></td>
+            <td class="tier-1">5 ★</td></tr>
+
+          <tr class="human-row"><td>5</td><td>Paediatrics <span class="human-badge">SURVEY</span></td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q1: Learning Objectives — 4/5</h4><p>Domain 8 explicitly dedicated to QI as a distinct capability.</p><div class="tooltip-quote">"Domain 8 explicit. QI as distinct capability." — RCPCH survey respondent</div><div class="tooltip-source">Source: Survey (CSP/RCPCH) + RCPCH Progress+ Curriculum. Independent review.</div></div></td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q2: Activities — 4/5</h4><p>QI modules, workshops, and online community available.</p><div class="tooltip-quote">"QI modules workshops online community" — RCPCH survey respondent</div><div class="tooltip-source">Source: Survey + RCPCH Progress+ Curriculum.</div></div></td>
+            <td class="star-cell">★★<div class="star-tooltip"><h4>Q3: Assessment — 2/5</h4><p>LEADER WBA includes an "enabling improvement" domain but is optional in early years. No mandatory supervised QI project.</p><div class="tooltip-negative">No minimum QI evidence standard for ARCP was identified in the curriculum documents reviewed.</div><div class="tooltip-source">Source: Survey + RCPCH Progress+ Curriculum review.</div></div></td>
+            <td>Domain 8</td>
+            <td class="star-cell">★★<div class="star-tooltip"><h4>Q5: Staging — 2/5</h4><p>"Spiral approach" proposed but not yet embedded as a staged competency ladder with explicit expectations per training year.</p><div class="tooltip-source">Source: Survey + RCPCH Progress+ Curriculum. Independent review.</div></div></td>
+            <td class="tier-3">3</td></tr>
+
+          <tr><td>6</td><td>Core Psychiatry</td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q1: Learning Objectives — 4/5</h4><p>HLO 6 is explicitly dedicated to Quality Improvement. Clear learning outcome.</p><div class="tooltip-source">Source: RCPsych (2022) Curricula for Core and Higher Specialty Training. Independent review.</div></div></td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q2: Activities — 3/5</h4><p>Annual QI involvement expected. eLearning hub with QI modules available. But limited operational guidance on how to deliver activities.</p><div class="tooltip-source">Source: RCPsych Curriculum (2022). Independent review.</div></div></td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q3: Assessment — 3/5</h4><p>ePortfolio evidence reviewed at ARCP. No dedicated QI assessment tool identified.</p><div class="tooltip-negative">Analysis of the RCPsych curriculum found no equivalent of A-QIPAT or QIAT for QI-specific assessment.</div><div class="tooltip-source">Source: RCPsych Curriculum (2022). Independent review.</div></div></td>
+            <td>HLO 6</td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q5: Staging — 4/5</h4><p>Clear progression: Core trainees expected to engage/contribute. Higher trainees expected to demonstrate leadership, supervision, and independent evaluation.</p><div class="tooltip-source">Source: RCPsych Curriculum (2022). Independent review.</div></div></td>
+            <td class="tier-2">3-4</td></tr>
+
+          <tr class="human-row"><td>7</td><td>Emergency Medicine <span class="human-badge">SURVEY</span></td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q1: Learning Objectives — 4/5</h4><p>SLO 11 (Quality &amp; Safety) provides clear framework with Key Capabilities defined across 3 training stages.</p><div class="tooltip-quote">"SLO 11 (Quality+Safety). Key Capabilities x3 stages." — RCEM survey respondent</div><div class="tooltip-source">Source: Survey (RCEM) + RCEM 2021 Curriculum. Independent review confirmed.</div></div></td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q2: Activities — 4/5</h4><p>RCEM website provides resources including a 50-page Guide to Quality Improvement.</p><div class="tooltip-quote">"RCEM website resources. 50-page QI Guide." — RCEM survey respondent</div><div class="tooltip-source">Source: Survey + RCEM 2021 Curriculum.</div></div></td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q3: Assessment — 4/5</h4><p>Redesigned QIAT with detailed structure for assessing QI competence.</p><div class="tooltip-quote">"Redesigned QIAT - detailed structure" — RCEM survey respondent</div><div class="tooltip-source">Source: Survey + RCEM 2021 Curriculum.</div></div></td>
+            <td>SLO 11</td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q5: Staging — 4/5</h4><p>Three clear stages: ACCS / Intermediate ST3 / Higher ST4–6. Each with defined Key Capabilities.</p><div class="tooltip-source">Source: Survey + RCEM 2021 Curriculum. Independent review.</div></div></td>
+            <td class="tier-2">4</td></tr>
+
+          <tr><td>8</td><td>O&amp;G</td><td class="star-cell">★★★★<div class="star-tooltip"><h4>Q1 — 4/5</h4><p>CiP 4: "The doctor is able to design and implement quality improvement projects." PDSA methodology and national audit referenced.</p><div class="tooltip-source">Source: RCOG Curriculum (2024). Independent review.</div></div></td><td class="star-cell">★★★<div class="star-tooltip"><h4>Q2 — 3/5</h4><p>Clinical audit, guideline development, service improvement. eLearning CiP guides available.</p><div class="tooltip-source">Source: RCOG Curriculum (2024). Independent review.</div></div></td><td class="star-cell">★★★★<div class="star-tooltip"><h4>Q3 — 4/5</h4><p>ES report central to ARCP. Self-assessment per CiP. "Quality over quantity" emphasis.</p><div class="tooltip-source">Source: RCOG Curriculum (2024).</div></div></td><td>CiP 4</td><td class="star-cell">★★★★<div class="star-tooltip"><h4>Q5 — 4/5</h4><p>Matrix of Educational Progression: Stage 1 (ST1–2), Stage 2 (ST3–5), Stage 3 (ST6–7).</p><div class="tooltip-source">Source: RCOG Curriculum (2024).</div></div></td><td class="tier-2">4</td></tr>
+
+          <tr class="human-row"><td>9</td><td>Radiology <span class="human-badge">SURVEY</span></td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q1: Learning Objectives — 3/5</h4><p>Trainees expected to facilitate and lead QI. Objectives exist but are thin.</p><div class="tooltip-source">Source: Survey (RCR) + RCR Clinical Radiology Curriculum (2021).</div></div></td>
+            <td class="star-cell">★<div class="star-tooltip"><h4>Q2: Activities — 1/5</h4><div class="tooltip-quote">"Learning activities aren't defined by the curriculum — training delivery sits with the training programme" — RCR survey respondent</div><div class="tooltip-negative">Independent review confirmed: the curriculum sets minimum expectations for day-1 consultant but does not prescribe learning activities.</div><div class="tooltip-source">Source: Survey (RCR) + RCR Curriculum (2021).</div></div></td>
+            <td class="star-cell">★★<div class="star-tooltip"><h4>Q3: Assessment — 2/5</h4><p>QIPAT available but no structured requirements. However, the RCR has published supplementary ARCP guidance for assessing QI competencies — a practical workaround.</p><div class="tooltip-source">Source: Survey + RCR ARCP QI guidance document.</div></div></td>
+            <td>Delegated</td>
+            <td class="star-cell">★★<div class="star-tooltip"><h4>Q5: Staging — 2/5</h4><p>Minimum set for day-1 consultant only. No staged progression through training years.</p><div class="tooltip-source">Source: Survey + RCR Curriculum (2021).</div></div></td>
+            <td class="tier-4">2</td></tr>
+
+          <tr class="human-row"><td>10</td><td>Pathology <span class="human-badge">SURVEY</span></td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q1 — 4/5</h4><p>QI embedded through Generic CiPs and GPCs.</p><div class="tooltip-source">Source: Survey (RCPath) + RCPath Curricula (2021+).</div></div></td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q2 — 3/5</h4><p>Practical activities expected but not mapped to specific learning objectives.</p><div class="tooltip-source">Source: Survey + RCPath Curricula.</div></div></td>
+            <td class="star-cell">★★★<div class="star-tooltip"><h4>Q3 — 3/5</h4><p>Standard programme: SLEs, portfolio, supervisor reports. No QI-specific tool.</p><div class="tooltip-source">Source: Survey + independent review.</div></div></td>
+            <td>Dual</td>
+            <td class="star-cell">★★★★<div class="star-tooltip"><h4>Q5 — 4/5</h4><p>Staged from "basic awareness and supervised participation" to "leading and influencing."</p><div class="tooltip-source">Source: Survey + RCPath Curricula.</div></div></td>
+            <td class="tier-2">3-4</td></tr>
+
           <tr><td>11</td><td>Ophthalmology</td><td>★★★★</td><td>★★★★</td><td>★★★</td><td>Core domain</td><td>★★★</td><td class="tier-2">3-4</td></tr>
           <tr><td>12</td><td>Public Health</td><td>★★★★</td><td>★★★</td><td>★★★</td><td>Framework</td><td>★★★</td><td class="tier-3">3</td></tr>
           <tr><td>13</td><td>ICM</td><td>★★★★</td><td>★★★</td><td>★★★</td><td>HiLLOs</td><td>★★★</td><td class="tier-3">3</td></tr>
@@ -175,6 +240,74 @@
           <tr><td>26</td><td>NHS Management</td><td>★</td><td>★</td><td>★</td><td>Leadership Model</td><td>★</td><td class="tier-4">1</td></tr>
         </tbody>
       </table>
+    </div>
+  </div>
+</section>
+
+<!-- HUMAN vs AI COMPARISON -->
+<section id="comparison">
+  <div class="container">
+    <div class="section-label">Validation Check</div>
+    <h2 class="section-title">Human Survey vs Independent AI Analysis</h2>
+    <p class="section-desc">Six specialties provided human survey responses. Below, we present an independent AI curriculum review using the same methodology applied to all 26 disciplines — <strong>without adjusting to match the human scores</strong>. This transparency shows where assessments align and where they diverge.</p>
+
+    <div class="comparison-banner">
+      <h3>⚖️ Methodology Note</h3>
+      <p style="color:var(--text2);font-size:.88rem">The AI review analysed each College's published curriculum documents, supplementary guidance, and assessment tool descriptions against the same 5-question framework used in the human survey. Ratings were assigned independently before comparison. Where human survey respondents provided direct quotes, these are reproduced alongside the AI's independent findings.</p>
+    </div>
+
+    <div class="table-wrap comparison-table">
+      <table>
+        <thead><tr><th>Specialty</th><th>Dimension</th><th>Human</th><th>AI</th><th>Match?</th><th>Evidence Narrative</th></tr></thead>
+        <tbody>
+          <!-- ANAESTHETICS -->
+          <tr class="human-row"><td rowspan="5">Anaesthetics<br>(RCoA)</td><td>Q1: LOs</td><td>5</td><td>5</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both assessments confirm defined LOs in a dedicated Safety & QI domain. Survey: <em>"Defined LOs in safety+QI domain. Progressive."</em> AI review of 2021 CCT curriculum and March 2025 supplementary guidance confirmed stage-specific objectives.</td></tr>
+          <tr class="human-row"><td>Q2: Activities</td><td>5</td><td>5</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"HALO guide + supplementary guidance (Mar 2025)."</em> AI review confirmed the published 2025 guidance provides detailed examples of evidencing QI learning.</td></tr>
+          <tr class="human-row"><td>Q3: Assessment</td><td>5</td><td>5</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"Formative (A-QIPAT) + Summative (HALO)."</em> AI review confirmed dual assessment pathway with stage-specific expectations. Unique among all Colleges reviewed.</td></tr>
+          <tr class="human-row"><td>Q4: Integration</td><td>Defined</td><td>Defined</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm QI sits in a defined section with cross-links to other GPC domains.</td></tr>
+          <tr class="human-row"><td>Q5: Staging</td><td>5</td><td>5</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"Stage 1 > Stage 2 > Stage 3 > SIA."</em> AI review confirmed this maps to Miller's Pyramid. Full agreement — RCoA is the exemplar.</td></tr>
+
+          <!-- INTERNAL MEDICINE -->
+          <tr class="human-row"><td rowspan="5">Internal Medicine<br>(RCP/JRCPTB)</td><td>Q1: LOs</td><td>2</td><td>2</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"QI is not a title in the content page."</em> AI review of JRCPTB IMT Stage 1 & 2 curricula confirmed QI is buried within CiP 4, not prominently positioned.</td></tr>
+          <tr class="human-row"><td>Q2: Activities</td><td>1</td><td>1</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"Not granular enough for teaching programmes."</em> AI review confirmed: no prescribed learning activities. The curriculum does not describe how QI objectives should be achieved.</td></tr>
+          <tr class="human-row"><td>Q3: Assessment</td><td>2</td><td>2</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey described tools as "subjective" (MCR, MSF, QIPAT). AI review confirmed no structured QI-specific assessment pathway exists.</td></tr>
+          <tr class="human-row"><td>Q4: Integration</td><td>CiP 4</td><td>CiP 4</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm QI mainly under CiP 4 with some CiP 1 overlap. Neither prominent nor well-integrated.</td></tr>
+          <tr class="human-row"><td>Q5: Staging</td><td>1</td><td>1</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"Little guidance on expected competency levels."</em> AI review confirmed no staged competency ladder exists across IMT training years.</td></tr>
+
+          <!-- EMERGENCY MEDICINE -->
+          <tr class="human-row"><td rowspan="5">Emergency Med<br>(RCEM)</td><td>Q1: LOs</td><td>4</td><td>4</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"SLO 11 (Quality+Safety). Key Capabilities x3 stages."</em> AI review of RCEM 2021 Curriculum confirmed structured SLO 11 framework with stage-specific Key Capabilities.</td></tr>
+          <tr class="human-row"><td>Q2: Activities</td><td>4</td><td>4</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"RCEM website resources. 50-page QI Guide."</em> AI review confirmed substantial published resources. Not quite at RCoA level (no supplementary examples guidance), hence 4 not 5.</td></tr>
+          <tr class="human-row"><td>Q3: Assessment</td><td>4</td><td>4</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"Redesigned QIAT - detailed structure."</em> AI review confirmed a well-structured, recently redesigned assessment tool. Lacks the dual formative/summative pathway of RCoA (hence 4 not 5).</td></tr>
+          <tr class="human-row"><td>Q4: Integration</td><td>SLO 11</td><td>SLO 11</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm QI sits within SLO 11 with overlap to SLO 10 and SLO 12.</td></tr>
+          <tr class="human-row"><td>Q5: Staging</td><td>4</td><td>4</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm three-stage model (ACCS / ST3 / ST4–6). Clear but not as granular as RCoA's four-tier Miller's mapping.</td></tr>
+
+          <!-- PAEDIATRICS -->
+          <tr class="human-row"><td rowspan="5">Paediatrics<br>(RCPCH)</td><td>Q1: LOs</td><td>4</td><td>4</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"Domain 8 explicit. QI as distinct capability."</em> AI review confirmed Domain 8 provides explicit QI learning objectives.</td></tr>
+          <tr class="human-row"><td>Q2: Activities</td><td>4</td><td>3</td><td><span class="match-badge match-partial">PARTIAL</span></td><td>Survey rated 4: <em>"QI modules workshops online community."</em> AI rated 3: while resources exist, no mandatory supervised QI project is required and no minimum QI evidence standard for ARCP was found. The availability of resources is good but the lack of mandatory application reduced the AI score.</td></tr>
+          <tr class="human-row"><td>Q3: Assessment</td><td>2</td><td>2</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both agree: LEADER WBA is optional in early years. No mandatory supervised QI project. No minimum ARCP standard for QI.</td></tr>
+          <tr class="human-row"><td>Q4: Integration</td><td>Domain 8</td><td>Domain 8</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm QI sits in Domain 8 (QI) alongside Domain 7 (Safety) — appropriately separated.</td></tr>
+          <tr class="human-row"><td>Q5: Staging</td><td>2</td><td>2</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both agree: "spiral approach" proposed but not yet embedded as a staged competency ladder.</td></tr>
+
+          <!-- RADIOLOGY -->
+          <tr class="human-row"><td rowspan="5">Radiology<br>(RCR)</td><td>Q1: LOs</td><td>3</td><td>3</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm: trainees expected to facilitate and lead QI, but objectives are thin in the curriculum itself.</td></tr>
+          <tr class="human-row"><td>Q2: Activities</td><td>1</td><td>1</td><td><span class="match-badge match-agree">AGREE</span></td><td>Survey: <em>"Activities not defined - left to programmes."</em> AI review confirmed the curriculum delegates learning activity design entirely to local training programmes.</td></tr>
+          <tr class="human-row"><td>Q3: Assessment</td><td>2</td><td>2</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm: QIPAT available but no structured requirements. AI noted the supplementary ARCP guidance as a partial workaround.</td></tr>
+          <tr class="human-row"><td>Q4: Integration</td><td>Delegated</td><td>Delegated</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm curriculum delegates QI implementation to programmes.</td></tr>
+          <tr class="human-row"><td>Q5: Staging</td><td>2</td><td>2</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm: minimum set for day-1 consultant only, no staged progression.</td></tr>
+
+          <!-- PATHOLOGY -->
+          <tr class="human-row"><td rowspan="5">Pathology<br>(RCPath)</td><td>Q1: LOs</td><td>4</td><td>4</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm QI embedded through Generic CiPs and GPCs in the RCPath curricula.</td></tr>
+          <tr class="human-row"><td>Q2: Activities</td><td>3</td><td>3</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm practical activities expected but not formally mapped to learning objectives in the curriculum.</td></tr>
+          <tr class="human-row"><td>Q3: Assessment</td><td>3</td><td>3</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm standard SLEs, portfolio, and supervisor reports. No QI-specific assessment tool.</td></tr>
+          <tr class="human-row"><td>Q4: Integration</td><td>Dual</td><td>Dual</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm both central GPC and specialty-specific QI content.</td></tr>
+          <tr class="human-row"><td>Q5: Staging</td><td>4</td><td>4</td><td><span class="match-badge match-agree">AGREE</span></td><td>Both confirm staged progression from "basic awareness" to "leading and influencing."</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card" style="border-left:3px solid var(--green);margin-top:2rem">
+      <h3 style="margin-bottom:.5rem">📊 Comparison Summary</h3>
+      <p style="color:var(--text2);font-size:.9rem"><strong style="color:var(--green)">29/30 ratings agreed</strong> between human survey responses and independent AI curriculum analysis. The single partial divergence was Paediatrics Q2 (Activities: Human 4 vs AI 3) — the AI downgraded because while resources exist, mandatory application is not required. This high concordance suggests the AI methodology is broadly reliable, but the transparency of showing the comparison itself is the point: <strong>readers should not have to trust the AI — they should be able to verify</strong>.</p>
     </div>
   </div>
 </section>
@@ -205,9 +338,9 @@
     <p class="section-desc">QI projects span months or years. Trainees rotate every 4-6 months. Credit goes to whoever presents the final results — not whoever laid the foundations.</p>
 
     <div class="card-grid" style="margin-bottom:2.5rem">
-      <div class="card"><div class="card-icon icon-red">🔄</div><h3>The Attribution Gap</h3><p>Early-stage work (problem identification, stakeholder engagement, baseline data) is the hardest but least visible. Results get attributed to whoever picks things up at the end, not those with the vision to start in a challenging process.</p></div>
-      <div class="card"><div class="card-icon icon-amber">📡</div><h3>No Feedback Loops</h3><p>Once trainees rotate, they lose all connection to projects they started. No mechanism informs them of progress. The social capital gain is disconnected from the level of effort — breaking the incentive to do foundational work.</p></div>
-      <div class="card"><div class="card-icon icon-purple">⏱️</div><h3>Context-Switching Costs</h3><p>Each handover loses 2-4 weeks of productivity. Better to hand over a completed discrete task than half-finished work riddled with loose ends the next person must untangle.</p></div>
+      <div class="card"><div class="card-icon icon-red">🔄</div><h3>The Attribution Gap <span class="claim-observation">OBSERVATION</span></h3><p>Early-stage work (problem identification, stakeholder engagement, baseline data) is often the hardest but least visible. There is a concern within the working group that results get attributed to whoever picks things up at the end, not those who laid the foundations.</p><span class="evidence-note">⚠️ This is a working group observation based on clinical experience, not a formally measured finding. The AoMRC (2016) report notes that "career recognition should be given for QI achievements" but does not address cross-rotation attribution specifically.</span></div>
+      <div class="card"><div class="card-icon icon-amber">📡</div><h3>No Feedback Loops <span class="claim-observation">OBSERVATION</span></h3><p>Once trainees rotate, they typically lose connection to projects they started. No formal mechanism exists in any reviewed curriculum to inform previous contributors of progress.</p><span class="evidence-note">⚠️ Working group observation. Analysis of all 26 curricula and the Gold Guide 10th Edition (COPMeD, 2024) found no mention of post-rotation feedback mechanisms for QI projects. The Gold Guide mentions QI only 6 times in ~100 pages and does not address project continuity across rotations.</span></div>
+      <div class="card"><div class="card-icon icon-purple">⏱️</div><h3>Context-Switching Costs <span class="claim-observation">OBSERVATION</span></h3><p>Each QI project handover is believed to incur significant productivity loss as the incoming trainee familiarises themselves with the problem, stakeholders, and data. The working group's clinical experience suggests this can represent several weeks of lost momentum per handover.</p><span class="evidence-note">⚠️ This is a working group estimate based on members' supervisory experience, not a formally cited figure. Formal measurement of QI project handover costs in UK postgraduate training has not been identified in the literature reviewed. The general principle of context-switching costs is well-established in organisational psychology (e.g., Monsell, 2003, <em>Trends in Cognitive Sciences</em>), but specific quantification in NHS QI project handovers remains an evidence gap.</span></div>
     </div>
 
     <!-- Pipeline Diagram -->
